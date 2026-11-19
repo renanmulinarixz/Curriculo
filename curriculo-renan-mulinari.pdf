@@ -1,21 +1,57 @@
 %PDF-1.4
+%‚„œ”
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/Producer (pypdf)
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+<<
+/Type /Page
+/MediaBox [ 0 0 595 842 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+>>
+>>
+/Contents 7 0 R
+/Parent 2 0 R
+>>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
 endobj
 6 0 obj
-<< /Length 4849 >>
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+>>
+endobj
+7 0 obj
+<<
+/Length 4910
+>>
 stream
 0.08 0.16 0.25 rg BT /F2 21 Tf 1 0 0 1 48 802 Tm (RENAN MULINARI SILVA) Tj ET
 0.06 0.45 0.52 rg BT /F1 9.5 Tf 1 0 0 1 48 769.45 Tm (Tecnologia da Informa\347\343o  |  Desenvolvimento  |  Infraestrutura) Tj ET
@@ -40,34 +76,46 @@ stream
 0.14 0.22 0.31 rg BT /F1 8.6 Tf 1 0 0 1 54 492.8499999999998 Tm (de solu\347\365es com agentes de intelig\352ncia artificial.) Tj ET
 0.06 0.43 0.49 rg BT /F2 10.2 Tf 1 0 0 1 48 471.5199999999998 Tm (FORMA\307\303O ACAD\312MICA) Tj ET
 0.80 0.85 0.88 RG 0.6 w 48 460.7099999999998 m 547 460.7099999999998 l S
-0.14 0.22 0.31 rg BT /F1 8.7 Tf 1 0 0 1 48 450.7099999999998 Tm (- Ensino M\351dio T\351cnico em Desenvolvimento Web e Mobile \227 Col\351gio COTEMIG \(Unidade Barroca\). Conclus\343o) Tj ET
-0.14 0.22 0.31 rg BT /F1 8.7 Tf 1 0 0 1 48 437.2249999999998 Tm (prevista: dezembro de 2026.) Tj ET
-0.14 0.22 0.31 rg BT /F1 8.7 Tf 1 0 0 1 48 422.7399999999998 Tm (- Ensino Fundamental \227 Escola SebUnimaster \(conclu\355do\)) Tj ET
-0.06 0.43 0.49 rg BT /F2 10.2 Tf 1 0 0 1 48 401.25499999999977 Tm (CURSOS COMPLEMENTARES E CERTIFICADOS) Tj ET
-0.80 0.85 0.88 RG 0.6 w 48 390.44499999999977 m 547 390.44499999999977 l S
-0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 380.44499999999977 Tm (- L\363gica de Programa\347\343o \227 OneByte \(certificado\)) Tj ET
-0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 367.4249999999998 Tm (- Hardware e Computadores \227 Cisco \(certificado\)) Tj ET
-0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 354.4049999999998 Tm (- Monitor Code Club \(certificado\)) Tj ET
-0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 341.3849999999998 Tm (- Minas Summit \227 edi\347\365es 2025 e 2026 \(participa\347\365es certificadas\)) Tj ET
-0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 328.36499999999984 Tm (- Hackathon by Canastra Ventures \(participa\347\343o certificada\)) Tj ET
-0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 315.34499999999986 Tm (- Hackathon SEB \227 edi\347\365es 2023 e 2024 \(certificados\)) Tj ET
-0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 302.3249999999999 Tm (- Representante de sala \227 2023 e 2024 \(certificados de participa\347\343o\)) Tj ET
-0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 289.3049999999999 Tm (- Ingl\352s \227 6 anos de estudo aut\364nomo e curso) Tj ET
-0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 276.2849999999999 Tm (- Imers\343o em automa\347\365es com n8n \227 Hashtag) Tj ET
-0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 263.26499999999993 Tm (- Planilhas Google \227 Udemy) Tj ET
+1 0 0 1 0 0 cm  BT /F1 8.7 Tf 14.4 TL ET
+.14 .22 .31 rg
+BT /F1 8.7 Tf 10.44 TL ET
+BT 1 0 0 1 48 450.71 Tm (- Ci\352ncia de Dados \227 PUC Minas. Matr\355cula realizada. In\355cio: 2027. Conclus\343o prevista: 2031.) Tj T* ET
+ 
+
+0.14 0.22 0.31 rg BT /F1 8.7 Tf 1 0 0 1 48 436.225 Tm (- Ensino M\351dio T\351cnico em Desenvolvimento Web e Mobile \227 Col\351gio COTEMIG \(Unidade Barroca\). Conclus\343o) Tj ET
+0.14 0.22 0.31 rg BT /F1 8.7 Tf 1 0 0 1 48 422.740 Tm (prevista: dezembro de 2026.) Tj ET
+0.14 0.22 0.31 rg BT /F1 8.7 Tf 1 0 0 1 48 408.255 Tm (- Ensino Fundamental \227 Escola SebUnimaster \(conclu\355do\)) Tj ET
+0.06 0.43 0.49 rg BT /F2 10.2 Tf 1 0 0 1 48 386.770 Tm (CURSOS COMPLEMENTARES E CERTIFICADOS) Tj ET
+0.80 0.85 0.88 RG 0.6 w 48 375.960 m 547 375.960 l S
+0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 365.960 Tm (- L\363gica de Programa\347\343o \227 OneByte \(certificado\)) Tj ET
+0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 352.940 Tm (- Hardware e Computadores \227 Cisco \(certificado\)) Tj ET
+0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 339.920 Tm (- Monitor Code Club \(certificado\)) Tj ET
+0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 326.900 Tm (- Minas Summit \227 edi\347\365es 2025 e 2026 \(participa\347\365es certificadas\)) Tj ET
+0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 313.880 Tm (- Hackathon by Canastra Ventures \(participa\347\343o certificada\)) Tj ET
+0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 300.860 Tm (- Hackathon SEB \227 edi\347\365es 2023 e 2024 \(certificados\)) Tj ET
+0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 287.840 Tm (- Representante de sala \227 2023 e 2024 \(certificados de participa\347\343o\)) Tj ET
+0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 274.820 Tm (- Ingl\352s \227 6 anos de estudo aut\364nomo e curso) Tj ET
+0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 261.800 Tm (- Imers\343o em automa\347\365es com n8n \227 Hashtag) Tj ET
+0.14 0.22 0.31 rg BT /F1 8.4 Tf 1 0 0 1 48 248.780 Tm (- Planilhas Google \227 Udemy) Tj ET
+
 endstream
 endobj
 xref
-0 7
+0 8
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000251 00000 n 
-0000000348 00000 n 
-0000000450 00000 n 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000162 00000 n 
+0000000300 00000 n 
+0000000397 00000 n 
+0000000499 00000 n 
 trailer
-<< /Size 7 /Root 1 0 R >>
+<<
+/Size 8
+/Root 3 0 R
+/Info 1 0 R
+>>
 startxref
-5350
+5461
 %%EOF
