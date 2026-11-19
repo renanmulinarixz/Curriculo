@@ -101,6 +101,59 @@
       color: #0f172a;
       font-weight: bold;
     }
+    .education-timeline {
+      position: relative;
+      list-style: none;
+      padding: 8px 0 0 26px;
+    }
+    .education-timeline::before {
+      content: "";
+      position: absolute;
+      left: 5px;
+      top: 5px;
+      width: 2px;
+      height: 13px;
+      background: #147c88;
+    }
+    .education-timeline::after {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: 0;
+      border-left: 4px solid transparent;
+      border-right: 4px solid transparent;
+      border-bottom: 6px solid #147c88;
+    }
+    .education-item {
+      position: relative;
+      margin-bottom: 20px;
+      break-inside: avoid;
+    }
+    .education-item:last-child { margin-bottom: 0; }
+    .education-item::before {
+      content: "";
+      position: absolute;
+      left: -25px;
+      top: 5px;
+      z-index: 1;
+      width: 10px;
+      height: 10px;
+      border: 2px solid #147c88;
+      border-radius: 50%;
+      background: #147c88;
+    }
+    .education-upcoming::before { background: #ffffff; }
+    .education-item:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      left: -21px;
+      top: 10px;
+      bottom: -30px;
+      width: 2px;
+      background: #cbd5e1;
+    }
+    .education-item .job-title,
+    .education-item .job-meta { line-height: 1.5; }
     .download-cv {
       display: inline-flex;
       align-items: center;
@@ -158,11 +211,22 @@
       <li>Utilização do Google Agent Development Kit (ADK) em atividades de desenvolvimento e experimentação de soluções com agentes de inteligência artificial.</li>
     </ul>
     <div class="section-title">FORMAÇÃO ACADÊMICA</div>
-    <ul class="custom-list">
-      <li>Ciência de Dados — PUC Minas. Matrícula realizada. Início: 2027. Conclusão prevista: 2031.</li>
-      <li>Ensino Médio Técnico em Desenvolvimento Web e Mobile — Colégio COTEMIG (Unidade Barroca). Conclusão prevista: dezembro de 2026.</li>
-      <li>Ensino Fundamental — Escola SebUnimaster (concluído)</li>
-    </ul>
+    <ol class="education-timeline" aria-label="Trajetória acadêmica, da formação mais recente para a mais antiga">
+      <li class="education-item education-upcoming">
+        <h2 class="job-title">Ciência de Dados — PUC Minas</h2>
+        <div class="job-meta">Início: 2027 · Conclusão prevista: 2031</div>
+        <div class="job-meta">Matrícula realizada</div>
+      </li>
+      <li class="education-item">
+        <h2 class="job-title">Ensino Médio Técnico em Desenvolvimento Web e Mobile — Colégio COTEMIG</h2>
+        <div class="job-meta">Conclusão prevista: dezembro de 2026</div>
+        <div class="job-meta">Unidade Barroca</div>
+      </li>
+      <li class="education-item">
+        <h2 class="job-title">Ensino Fundamental — Escola SebUnimaster</h2>
+        <div class="job-meta">Concluído</div>
+      </li>
+    </ol>
     <div class="section-title">CURSOS COMPLEMENTARES E CERTIFICADOS</div>
     <ul class="custom-list">
       <li>Lógica de Programação — OneByte (certificado)</li>
