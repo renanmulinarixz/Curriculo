@@ -171,16 +171,31 @@
     .download-cv:hover { background: #0d5864; }
     .download-cv:focus-visible { outline: 3px solid #a5d8df; outline-offset: 3px; }
     @media print {
+      @page { size: A4; margin: 12mm 14mm; }
       .download-cv { display: none; }
       body {
-        background: none;
+        display: block;
+        background: #fff;
         padding: 0;
+        print-color-adjust: exact;
       }
       .paper {
         box-shadow: none;
-        padding: 20px;
-        max-width: 100%;
+        padding: 0;
+        max-width: none;
       }
+      .header { margin-bottom: 14px; }
+      .section-title {
+        margin-top: 15px;
+        margin-bottom: 7px;
+        break-after: avoid;
+      }
+      ul.custom-list li {
+        line-height: 1.4;
+        break-inside: avoid;
+      }
+      .education-item { margin-bottom: 12px; }
+      .education-item:not(:last-child)::after { bottom: -22px; }
     }
   </style>
 </head>
